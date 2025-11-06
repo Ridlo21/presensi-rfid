@@ -49,7 +49,7 @@
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link  {{ request()->segment(1) == 'karyawan' || request()->segment(1) == 'karyawanAdd' ? 'active' : '' }}"
+                        <a class="nav-link  {{ request()->segment(1) == 'karyawan' || request()->segment(1) == 'karyawanAdd' || request()->segment(1) == 'editKaryawan' ? 'active' : '' }}"
                             href="{{ route('karyawan') }}">
                             <i class="nav-icon fe fe-users me-2"></i>
                             Entry Karyawan
@@ -145,26 +145,6 @@
                                                 Online
                                             </a>
                                         </li>
-                                        {{-- <li>
-                                            <a class="dropdown-item"
-                                                href="https://geeksui.codescandy.com/geeks/pages/profile-edit.html">
-                                                <i class="fe fe-user me-2"></i>
-                                                Profile
-                                            </a>
-                                        </li>
-                                        <li>
-                                            <a class="dropdown-item"
-                                                href="https://geeksui.codescandy.com/geeks/pages/student-subscriptions.html">
-                                                <i class="fe fe-star me-2"></i>
-                                                Subscription
-                                            </a>
-                                        </li> --}}
-                                        {{-- <li>
-                                            <a class="dropdown-item" href="#">
-                                                <i class="fe fe-settings me-2"></i>
-                                                Settings
-                                            </a>
-                                        </li> --}}
                                     </ul>
                                     <div class="dropdown-divider"></div>
                                     <ul class="list-unstyled">

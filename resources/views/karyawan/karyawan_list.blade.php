@@ -56,7 +56,7 @@
                                                         @method('POST')
                                                         <button class="btn btn-sm btn-success"
                                                             {{ $item->status == 'sudah' ? 'disabled' : '' }}
-                                                            type="submit">Mode</button>
+                                                            type="submit">Enroll</button>
                                                     </form>
                                                     {{-- <form action="{{ route('setmode', ['id' => $item->id]) }}"
                                                         method="POST">
